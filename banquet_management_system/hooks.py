@@ -6,6 +6,17 @@ app_email = "soundsofnation29@gmail.com"
 app_license = "mit"
 required_apps = ["erpnext"]
 
+app_logo_url = "/assets/banquet_management_system/images/whms-logo.svg"
+add_to_apps_screen = [
+    {
+        "name": "banquet_management_system",
+        "logo": app_logo_url,
+        "title": "Banquet Management System",
+        "route": "/desk/banquet-management-system",
+        "sequence_id": 30,
+    }
+]
+
 fixtures = [
     {
         "dt": "Custom Field",

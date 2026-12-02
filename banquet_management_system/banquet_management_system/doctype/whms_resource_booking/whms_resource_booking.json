@@ -1,0 +1,22 @@
+{
+ "doctype": "DocType",
+ "name": "WHMS Resource Booking",
+ "module": "Banquet Management System",
+ "autoname": "format:RES-{#####}",
+ "engine": "InnoDB",
+ "is_submittable": 1,
+ "is_calendar_and_gantt": 1,
+ "field_order": ["resource", "quantity", "event_from", "event_to", "banquet_booking", "visitor", "notes"],
+ "fields": [
+  {"fieldname": "resource", "fieldtype": "Link", "label": "Resource", "options": "WHMS Resource", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "quantity", "fieldtype": "Int", "label": "Quantity", "default": "1", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "event_from", "fieldtype": "Datetime", "label": "Start", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "event_to", "fieldtype": "Datetime", "label": "End", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "banquet_booking", "fieldtype": "Link", "label": "Banquet Booking", "options": "Banquet Booking", "in_list_view": 1},
+  {"fieldname": "visitor", "fieldtype": "Link", "label": "Visitor", "options": "Visitor"},
+  {"fieldname": "notes", "fieldtype": "Small Text", "label": "Notes"}
+ ],
+ "permissions": [{"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1, "submit": 1, "cancel": 1, "amend": 1, "report": 1, "export": 1}],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

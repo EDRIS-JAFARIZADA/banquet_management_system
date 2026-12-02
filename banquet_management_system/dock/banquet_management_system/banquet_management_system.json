@@ -1,0 +1,18 @@
+{
+ "app": "banquet_management_system",
+ "doctype": "Dock",
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "organization",
+   "link_to": "Banquet Management System",
+   "link_type": "Sidebar",
+   "title": "Banquet Management System"
+  }
+ ],
+ "name": "Banquet Management System",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Banquet Management System"
+}
